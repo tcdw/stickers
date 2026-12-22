@@ -41,5 +41,7 @@ git diff --check
 ## 提交
 
 ```txt
-fc2b8d6 feat: redraw Yukino Wan single stickers
+- `fc2b8d6` feat: redraw Yukino Wan single stickers
+- `6c70dd7` feat(stickers): complete giggle and crying redraws and add umbrella emoji
+- `3154f32` docs: add Yukino Wan single pack redo devlog
 ```
